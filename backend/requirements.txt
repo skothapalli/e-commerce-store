@@ -1,0 +1,8 @@
+fastapi==0.75.0
+uvicorn==0.17.0
+pydantic==1.8.2
+bson==0.5.10
+motor==2.4.0
+python-dotenv==0.19.1
+bcrypt==3.2.0
+pytest==7.1.2

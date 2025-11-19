@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node.js
+node_modules/
+build/
+dist/
+
+# Docker
+*.env
+*.db
+
+# Yarn
+yarn-error.log
